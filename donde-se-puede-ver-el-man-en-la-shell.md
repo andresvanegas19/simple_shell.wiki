@@ -1,1 +1,0 @@
-esto es un breve explicacion sobre el man
