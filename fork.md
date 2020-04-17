@@ -1,1 +1,1 @@
-Aca el uso del fork y porque
+fork() duplicates the process, so after calling fork there are actually 2 instances of your program running.
